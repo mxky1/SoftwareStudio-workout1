@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Color-Changing Bottle — Thermal Hydration, Visually Perfected</title>
+  <meta name="description" content="A modern insulated thermal water bottle that changes color based on your drink's temperature. Keeps drinks hot or cold with an instant visual temperature cue.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Sticky Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#image" class="brand" aria-label="Smart Color-Changing Bottle Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Smart Bottle</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#image" class="nav-link active">Image</a></li>
+          <li><a href="#details" class="nav-link">Details</a></li>
+          <li><a href="#pros" class="nav-link">Pros</a></li>
+          <li><a href="#cons" class="nav-link">Cons</a></li>
+          <li><a href="#review" class="nav-link">Review</a></li>
+          <li><a href="#buy" class="nav-link nav-cta">Buy</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Product Image / Hero Section -->
+    <section id="image" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Thermochromic Thermal Hydration</span>
+          <h1 class="hero-title">Smart Color-Changing Bottle</h1>
+          <p class="hero-subtitle">
+            A modern insulated water bottle that shifts color with the temperature of your drink—keeping beverages hot or cold while helping you recognize the heat visually at a glance.
+          </p>
+
+          <div class="hero-highlights" aria-label="Key product highlights">
+            <span class="pill"><span class="pill-dot cold"></span> 24h Cold</span>
+            <span class="pill"><span class="pill-dot hot"></span> 12h Hot</span>
+            <span class="pill"><span class="pill-dot neutral"></span> Zero Batteries</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#buy" class="btn btn-primary">Buy Now — $39</a>
+            <a href="#details" class="btn btn-secondary">How It Works</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="product-stage">
+            <div class="ambient-glow" aria-hidden="true"></div>
+            <img
+              src="assets/bottle-hero.svg"
+              alt="Smart Color-Changing Bottle in matte obsidian stainless steel with a glowing blue-to-amber temperature-reactive band"
+              class="hero-image"
+              width="640"
+              height="640"
+            >
+            <div class="stage-caption" aria-hidden="true">
+              <span class="temp-chip cold-chip">Cold &lt; 10°C</span>
+              <span class="temp-chip neutral-chip">Mild</span>
+              <span class="temp-chip hot-chip">Hot &gt; 45°C</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Details Section -->
+    <section id="details" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Engineering &amp; Design</span>
+          <h2 class="section-title">Product Details</h2>
+          <p class="section-subtitle">
+            Built for everyday carry, combining double-wall vacuum insulation with a passive heat-reactive exterior.
+          </p>
+        </div>
+
+        <!-- Core Features Grid -->
+        <div class="features-grid">
+          <article class="card feature-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v14" />
+                <path d="M8 6h8" />
+                <circle cx="12" cy="18" r="4" />
+              </svg>
+            </div>
+            <h3>Double-Wall Insulation</h3>
+            <p>Vacuum-sealed inner chamber keeps icy water cold for up to 24 hours and morning coffee hot for up to 12 hours without exterior condensation.</p>
+          </article>
+
+          <article class="card feature-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h3>18/8 Food-Grade Steel</h3>
+            <p>Crafted from BPA-free, rust-resistant stainless steel that preserves pure beverage flavor with zero metallic aftertaste.</p>
+          </article>
+
+          <article class="card feature-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Leak-Proof Precision Cap</h3>
+            <p>Twists shut with a medical-grade silicone seal ring so you can toss the bottle into a backpack or gym bag with confidence.</p>
+          </article>
+
+          <article class="card feature-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+            </div>
+            <h3>Passive Color Band</h3>
+            <p>Thermochromic micro-pigments react naturally to temperature changes—meaning zero batteries, no charging cables, and no fragile LEDs.</p>
+          </article>
+        </div>
+
+        <!-- How the Color-Changing Feature Works + Interactive Preview -->
+        <div class="how-it-works card reveal">
+          <div class="how-copy">
+            <span class="eyebrow">Interactive Demo</span>
+            <h3>How the Color-Changing Feature Works</h3>
+            <p>
+              The upper thermal collar connects directly to the inner steel neck, transferring heat safely to a thin outer coat of <strong>thermochromic pigments</strong>. As liquid warms or cools that zone, the pigment molecules shift structure and reflect different wavelengths of light:
+            </p>
+            <ul class="color-legend">
+              <li>
+                <span class="legend-swatch cold"></span>
+                <div>
+                  <strong>Glacier Blue (Below 10°C / 50°F):</strong> Signals chilled, refreshing water or iced drinks.
+                </div>
+              </li>
+              <li>
+                <span class="legend-swatch neutral"></span>
+                <div>
+                  <strong>Cool Graphite (10°C – 44°C):</strong> Indicates room-temperature or gently warm liquids.
+                </div>
+              </li>
+              <li>
+                <span class="legend-swatch hot"></span>
+                <div>
+                  <strong>Ember Coral (45°C+ / 113°F+):</strong> Visual warning that your coffee or tea is still hot.
+                </div>
+              </li>
+            </ul>
+
+            <div class="temp-controls">
+              <div class="preset-buttons" role="group" aria-label="Temperature presets">
+                <button type="button" class="preset-btn active" data-temp="4">Ice Cold (4°C)</button>
+                <button type="button" class="preset-btn" data-temp="24">Room Temp (24°C)</button>
+                <button type="button" class="preset-btn" data-temp="68">Hot Tea (68°C)</button>
+              </div>
+              <label for="temp-slider" class="slider-label">
+                <span>Simulate Drink Temperature:</span>
+                <strong id="temp-readout">4°C (39°F)</strong>
+              </label>
+              <input
+                type="range"
+                id="temp-slider"
+                min="0"
+                max="85"
+                value="4"
+                aria-label="Simulate drink temperature in Celsius"
+              >
+            </div>
+          </div>
+
+          <!-- Visual Interactive Bottle Indicator -->
+          <div class="how-visual" aria-live="polite">
+            <div class="demo-bottle-wrapper state-cold" id="demo-bottle">
+              <div class="demo-cap"></div>
+              <div class="demo-neck"></div>
+              <div class="demo-body">
+                <div class="demo-band" id="demo-band"></div>
+                <span class="demo-label">500 ML</span>
+              </div>
+            </div>
+            <div class="demo-status-box">
+              <span class="status-badge" id="demo-badge">Ice Cold</span>
+              <p id="demo-description">Band glows Glacier Blue—your drink is chilled and ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Pros Section -->
+    <section id="pros" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Key Advantages</span>
+          <h2 class="section-title">Pros</h2>
+          <p class="section-subtitle">
+            Why a temperature-reactive bottle makes daily hydration safer and more intuitive.
+          </p>
+        </div>
+
+        <div class="pros-cons-grid">
+          <article class="card pro-card reveal">
+            <span class="badge badge-pro">Pro 01</span>
+            <h3>Instant Visual Safety Cue</h3>
+            <p>Avoid unexpected scalding sips from hot coffee or tea—just glance at the color band before opening the cap.</p>
+          </article>
+
+          <article class="card pro-card reveal">
+            <span class="badge badge-pro">Pro 02</span>
+            <h3>No Batteries or Charging</h3>
+            <p>Because the color shift is driven by thermochromic physics rather than electronics, it works reliably everywhere with zero upkeep.</p>
+          </article>
+
+          <article class="card pro-card reveal">
+            <span class="badge badge-pro">Pro 03</span>
+            <h3>Long-Lasting Thermal Hold</h3>
+            <p>Double-wall vacuum insulation keeps beverages at your preferred temperature through long commutes, workouts, or study sessions.</p>
+          </article>
+
+          <article class="card pro-card reveal">
+            <span class="badge badge-pro">Pro 04</span>
+            <h3>Sustainable Daily Habit</h3>
+            <p>Durable reusable steel replaces single-use plastic bottles and disposable coffee cups while fitting standard car cup holders.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Cons Section -->
+    <section id="cons" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Honest Limitations</span>
+          <h2 class="section-title">Cons</h2>
+          <p class="section-subtitle">
+            Every product has trade-offs. Here are the realistic limitations to know before choosing this bottle.
+          </p>
+        </div>
+
+        <div class="pros-cons-grid">
+          <article class="card con-card reveal">
+            <span class="badge badge-con">Con 01</span>
+            <h3>Hand-Wash Recommended</h3>
+            <p>High-temperature dishwasher cycles and harsh detergents can gradually fade the exterior thermochromic coating.</p>
+          </article>
+
+          <article class="card con-card reveal">
+            <span class="badge badge-con">Con 02</span>
+            <h3>Brief Color Adaptation Delay</h3>
+            <p>Because the lower body is vacuum-insulated, the reactive upper collar takes roughly 10–15 seconds after pouring or tilting to reflect the liquid temperature.</p>
+          </article>
+
+          <article class="card con-card reveal">
+            <span class="badge badge-con">Con 03</span>
+            <h3>Not Microwave or Freezer Safe</h3>
+            <p>Like all stainless-steel vacuum bottles, it cannot be placed in a microwave or left full in a freezer.</p>
+          </article>
+
+          <article class="card con-card reveal">
+            <span class="badge badge-con">Con 04</span>
+            <h3>Costs More Than Basic Bottles</h3>
+            <p>The specialized heat-sensitive finish adds a modest premium compared to a plain, non-reactive insulated bottle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Review Section (Clearly Labeled Sample Reviews) -->
+    <section id="review" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Illustrative Feedback</span>
+          <h2 class="section-title">Sample Reviews</h2>
+          <p class="section-subtitle">
+            Preview how customer impressions could look on this product page.
+          </p>
+        </div>
+
+        <div class="disclaimer-banner reveal" role="note">
+          <strong>Important Notice:</strong> The cards below are <strong>sample example reviews</strong> written for demonstration purposes only—they are <strong>not</strong> real customer testimonials.
+        </div>
+
+        <div class="reviews-grid">
+          <article class="card review-card reveal">
+            <div class="review-top">
+              <span class="example-tag">Example Review</span>
+              <span class="stars" aria-label="Sample rating 5 out of 5">★★★★★</span>
+            </div>
+            <p class="review-quote">
+              “Seeing the band shift to warm coral reminds me my herbal tea is still hot before I take a quick sip at my desk.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">ML</div>
+              <div>
+                <strong>Maya L.</strong>
+                <span>Sample Persona · Commuter</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card review-card reveal">
+            <div class="review-top">
+              <span class="example-tag">Example Review</span>
+              <span class="stars" aria-label="Sample rating 5 out of 5">★★★★★</span>
+            </div>
+            <p class="review-quote">
+              “I like that there are no batteries or screens to charge. My gym water stays icy cold, and the blue indicator looks super clean.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">DK</div>
+              <div>
+                <strong>Daniel K.</strong>
+                <span>Sample Persona · Runner</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card review-card reveal">
+            <div class="review-top">
+              <span class="example-tag">Example Review</span>
+              <span class="stars" aria-label="Sample rating 4 out of 5">★★★★☆</span>
+            </div>
+            <p class="review-quote">
+              “Hand-washing takes an extra moment, so it is worth keeping that in mind, but the matte finish feels really solid in hand.”
+            </p>
+            <div class="reviewer">
+              <div class="avatar" aria-hidden="true">PS</div>
+              <div>
+                <strong>Priya S.</strong>
+                <span>Sample Persona · Designer</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Buy Section (Demo Checkout Only) -->
+    <section id="buy" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Demo Storefront</span>
+          <h2 class="section-title">Buy Smart Color-Changing Bottle</h2>
+          <p class="section-subtitle">
+            Interactive pricing preview—no real payment or checkout occurs on this page.
+          </p>
+        </div>
+
+        <div class="buy-card card reveal">
+          <div class="buy-info">
+            <span class="demo-pill">Demo Only · No Real Payment</span>
+            <h3>Smart Color-Changing Bottle (500 ml / 17 oz)</h3>
+            <p class="buy-summary">
+              Includes the insulated stainless-steel bottle, leak-proof precision cap, and care guide.
+            </p>
+
+            <div class="option-group">
+              <span class="option-label">Select Finish: <strong id="selected-finish">Obsidian Matte</strong></span>
+              <div class="swatch-row" role="group" aria-label="Bottle finish options">
+                <button type="button" class="swatch-btn active" data-finish="Obsidian Matte" aria-label="Obsidian Matte" style="--swatch: #1e293b;"></button>
+                <button type="button" class="swatch-btn" data-finish="Pearl White" aria-label="Pearl White" style="--swatch: #e2e8f0;"></button>
+                <button type="button" class="swatch-btn" data-finish="Brushed Slate" aria-label="Brushed Slate" style="--swatch: #64748b;"></button>
+              </div>
+            </div>
+
+            <div class="option-group">
+              <span class="option-label">Quantity:</span>
+              <div class="qty-stepper">
+                <button type="button" id="qty-decrease" aria-label="Decrease quantity">−</button>
+                <span id="qty-value" aria-live="polite">1</span>
+                <button type="button" id="qty-increase" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+
+            <ul class="included-list">
+              <li>12h Hot / 24h Cold Vacuum Insulation</li>
+              <li>Passive Thermochromic Indicator Band</li>
+              <li>BPA-Free 18/8 Stainless Steel</li>
+            </ul>
+          </div>
+
+          <div class="buy-checkout">
+            <div class="price-block">
+              <span class="price-label">Demo Total</span>
+              <div class="price-amount" id="buy-total">$39</div>
+              <span class="price-note">$39 each · Free demo preview</span>
+            </div>
+            <button type="button" class="btn btn-primary btn-large" id="buy-now-btn">
+              Buy Now (Demo)
+            </button>
+            <p class="checkout-disclaimer">
+              Clicking “Buy Now (Demo)” opens a sample confirmation dialog. No payment details are collected or processed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Have a question about this product concept or how the landing page works? Send a test message using the demo form.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <strong>Demo Email</strong>
+              <span>hello@smartbottle-demo.example</span>
+            </div>
+            <div class="contact-item">
+              <strong>Hours (Demo)</strong>
+              <span>Monday – Friday, 9:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="card contact-form reveal" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="Alex Rivera" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" placeholder="alex@example.com" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Ask about sizing, colors, or temperature range..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Demo Message</button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Smart Color-Changing Bottle</strong> — Local Beginner Web Project Demo.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Demo Buy Now Modal -->
+  <div class="modal-backdrop" id="buy-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <span class="demo-pill">Demo Confirmation</span>
+      <h3 id="modal-title">Order Preview (No Payment Processed)</h3>
+      <p id="modal-summary">
+        You selected 1 × Smart Color-Changing Bottle (Obsidian Matte) for $39.
+      </p>
+      <p class="modal-note">
+        This is a front-end demonstration button only. No card information was requested and no real purchase was made.
+      </p>
+      <button type="button" class="btn btn-primary" id="close-modal-btn">Close Preview</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
